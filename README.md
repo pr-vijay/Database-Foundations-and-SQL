@@ -8,7 +8,7 @@
 ---
 
 ## 📚 Lesson 1: Introduction to Databases, DBMS, and Database Design
-*(6 Sections · ~45 min · 5 Activities)*
+*(6 Sections · 5 Activities · ✅ COMPLETE)*
 
 - [x] **Section 1: Evolution of Data Storage — File Systems vs. Databases**  
   *Covered: The school CSV scenario, the 7 file-system problems, and how databases solve them.*  
@@ -34,12 +34,14 @@
   *Covered: On-premise/local vs. cloud-hosted databases, trade-offs (storage, management, scalability, connectivity, backups), and use cases.*  
   📁 Notes: [`01_rdbms_fundamentals/06_local_vs_cloud_databases.md`](01_rdbms_fundamentals/06_local_vs_cloud_databases.md)
 
-- [ ] **Activities & Recap Challenge** *(Up Next)*
+- [x] **Activities 1 to 5 (Concept Verification & Scenarios)**  
+  *Covered: 5 interactive activities: File-system problems, Data vs DB vs DBMS classification, Database type selection, Command classification, Local vs Cloud decision-making.*  
+  📁 Solutions: [`01_rdbms_fundamentals/07_activities_and_solutions.md`](01_rdbms_fundamentals/07_activities_and_solutions.md)
 
 ---
 
 ## 📚 Upcoming Lessons in Chapter 1
-- **Lesson 2:** Fundamentals of SQL Query with PostgreSQL and DBeaver
+- **Lesson 2:** Fundamentals of SQL Query with PostgreSQL and DBeaver *(Up Next)*
 - **Lesson 3:** Database Transactions & ER Diagrams
 
 ---
@@ -51,5 +53,6 @@
 * 📄 [`01_rdbms_fundamentals/04_relational_model_structure.md`](01_rdbms_fundamentals/04_relational_model_structure.md) — Section 4 Study Notes
 * 📄 [`01_rdbms_fundamentals/05_the_five_database_languages.md`](01_rdbms_fundamentals/05_the_five_database_languages.md) — Section 5 Study Notes
 * 📄 [`01_rdbms_fundamentals/06_local_vs_cloud_databases.md`](01_rdbms_fundamentals/06_local_vs_cloud_databases.md) — Section 6 Study Notes
+* 📄 [`01_rdbms_fundamentals/07_activities_and_solutions.md`](01_rdbms_fundamentals/07_activities_and_solutions.md) — All 5 Activities & Verified Solutions
 * 💾 [`01_rdbms_fundamentals/01_students_courses_enrollments.sql`](01_rdbms_fundamentals/01_students_courses_enrollments.sql) — Canonical SQL Schema
 * 🗄️ [`academic_system.db`](academic_system.db) — Live SQLite practice database
