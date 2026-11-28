@@ -15,15 +15,18 @@
   📁 Notes: [`01_rdbms_fundamentals/01_file_systems_vs_databases.md`](01_rdbms_fundamentals/01_file_systems_vs_databases.md)
 
 - [x] **Section 2: Data, Database, and DBMS — Core Definitions**  
-  *Covered: The hierarchy (Data → Database → DBMS), popular DBMS engines (PostgreSQL, MySQL, SQLite, MongoDB), the 8 functions of a DBMS, and distinguishing raw data vs. databases vs. software.*  
+  *Covered: The hierarchy (Data → Database → DBMS), popular DBMS engines (PostgreSQL, MySQL, SQLite, MongoDB), the 8 functions of a DBMS.*  
   📁 Notes: [`01_rdbms_fundamentals/02_data_database_dbms.md`](01_rdbms_fundamentals/02_data_database_dbms.md)
 
 - [x] **Section 3: Database Types (Relational, NoSQL, Graph, Distributed)**  
-  *Covered: The 4 major database types, their storage models, use cases, and why spreadsheets are file storage, not databases.*  
+  *Covered: The 4 major database types, their storage models, use cases, and why spreadsheets are file storage.*  
   📁 Notes: [`01_rdbms_fundamentals/03_database_types.md`](01_rdbms_fundamentals/03_database_types.md)
 
-- [ ] **Section 4: The Relational Model (Tables, Rows, Columns, Schemas)** *(Up Next)*
-- [ ] **Section 5: Database Languages (DDL, DML, DQL, DCL, TCL)**
+- [x] **Section 4: The Relational Model (Tables, Rows, Columns, Schemas)**  
+  *Covered: Table = Entity, Row = Record, Column = Attribute, and how bridge tables connect many-to-many relationships (students, courses, enrollments).*  
+  📁 Notes: [`01_rdbms_fundamentals/04_relational_model_structure.md`](01_rdbms_fundamentals/04_relational_model_structure.md)
+
+- [ ] **Section 5: Database Languages (DDL, DML, DQL, DCL, TCL)** *(Up Next)*
 - [ ] **Section 6: Local Databases vs. Cloud Databases**
 - [ ] **Activities & Recap Challenge**
 
@@ -39,5 +42,6 @@
 * 📄 [`01_rdbms_fundamentals/01_file_systems_vs_databases.md`](01_rdbms_fundamentals/01_file_systems_vs_databases.md) — Section 1 Study Notes
 * 📄 [`01_rdbms_fundamentals/02_data_database_dbms.md`](01_rdbms_fundamentals/02_data_database_dbms.md) — Section 2 Study Notes
 * 📄 [`01_rdbms_fundamentals/03_database_types.md`](01_rdbms_fundamentals/03_database_types.md) — Section 3 Study Notes
+* 📄 [`01_rdbms_fundamentals/04_relational_model_structure.md`](01_rdbms_fundamentals/04_relational_model_structure.md) — Section 4 Study Notes
 * 💾 [`01_rdbms_fundamentals/01_students_courses_enrollments.sql`](01_rdbms_fundamentals/01_students_courses_enrollments.sql) — Canonical SQL Schema
 * 🗄️ [`academic_system.db`](academic_system.db) — Live SQLite practice database
