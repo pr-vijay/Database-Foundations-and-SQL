@@ -18,8 +18,11 @@
   *Covered: The hierarchy (Data → Database → DBMS), popular DBMS engines (PostgreSQL, MySQL, SQLite, MongoDB), the 8 functions of a DBMS, and distinguishing raw data vs. databases vs. software.*  
   📁 Notes: [`01_rdbms_fundamentals/02_data_database_dbms.md`](01_rdbms_fundamentals/02_data_database_dbms.md)
 
-- [ ] **Section 3: Database Types (Relational, NoSQL, Graph, Distributed)** *(Up Next)*
-- [ ] **Section 4: The Relational Model (Tables, Rows, Columns, Schemas)**
+- [x] **Section 3: Database Types (Relational, NoSQL, Graph, Distributed)**  
+  *Covered: The 4 major database types, their storage models, use cases, and why spreadsheets are file storage, not databases.*  
+  📁 Notes: [`01_rdbms_fundamentals/03_database_types.md`](01_rdbms_fundamentals/03_database_types.md)
+
+- [ ] **Section 4: The Relational Model (Tables, Rows, Columns, Schemas)** *(Up Next)*
 - [ ] **Section 5: Database Languages (DDL, DML, DQL, DCL, TCL)**
 - [ ] **Section 6: Local Databases vs. Cloud Databases**
 - [ ] **Activities & Recap Challenge**
@@ -33,7 +36,8 @@
 ---
 
 ## 📁 Workspace Files
-* 📄 [`01_rdbms_fundamentals/01_file_systems_vs_databases.md`](01_rdbms_fundamentals/01_file_systems_vs_databases.md) — Section 1 Study Notes & Knowledge Checks
-* 📄 [`01_rdbms_fundamentals/02_data_database_dbms.md`](01_rdbms_fundamentals/02_data_database_dbms.md) — Section 2 Study Notes & 8 DBMS Functions
-* 💾 [`01_rdbms_fundamentals/01_students_courses_enrollments.sql`](01_rdbms_fundamentals/01_students_courses_enrollments.sql) — Canonical Students, Courses & Enrollments SQL Schema
+* 📄 [`01_rdbms_fundamentals/01_file_systems_vs_databases.md`](01_rdbms_fundamentals/01_file_systems_vs_databases.md) — Section 1 Study Notes
+* 📄 [`01_rdbms_fundamentals/02_data_database_dbms.md`](01_rdbms_fundamentals/02_data_database_dbms.md) — Section 2 Study Notes
+* 📄 [`01_rdbms_fundamentals/03_database_types.md`](01_rdbms_fundamentals/03_database_types.md) — Section 3 Study Notes
+* 💾 [`01_rdbms_fundamentals/01_students_courses_enrollments.sql`](01_rdbms_fundamentals/01_students_courses_enrollments.sql) — Canonical SQL Schema
 * 🗄️ [`academic_system.db`](academic_system.db) — Live SQLite practice database
