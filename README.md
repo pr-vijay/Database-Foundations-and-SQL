@@ -30,8 +30,11 @@
   *Covered: The 5 languages: DDL (structure), DML (data modification), DQL (data retrieval), DCL (permissions), and TCL (transactions).*  
   📁 Notes: [`01_rdbms_fundamentals/05_the_five_database_languages.md`](01_rdbms_fundamentals/05_the_five_database_languages.md)
 
-- [ ] **Section 6: Local Databases vs. Cloud Databases** *(Up Next)*
-- [ ] **Activities & Recap Challenge**
+- [x] **Section 6: Local Databases vs. Cloud Databases**  
+  *Covered: On-premise/local vs. cloud-hosted databases, trade-offs (storage, management, scalability, connectivity, backups), and use cases.*  
+  📁 Notes: [`01_rdbms_fundamentals/06_local_vs_cloud_databases.md`](01_rdbms_fundamentals/06_local_vs_cloud_databases.md)
+
+- [ ] **Activities & Recap Challenge** *(Up Next)*
 
 ---
 
@@ -47,5 +50,6 @@
 * 📄 [`01_rdbms_fundamentals/03_database_types.md`](01_rdbms_fundamentals/03_database_types.md) — Section 3 Study Notes
 * 📄 [`01_rdbms_fundamentals/04_relational_model_structure.md`](01_rdbms_fundamentals/04_relational_model_structure.md) — Section 4 Study Notes
 * 📄 [`01_rdbms_fundamentals/05_the_five_database_languages.md`](01_rdbms_fundamentals/05_the_five_database_languages.md) — Section 5 Study Notes
+* 📄 [`01_rdbms_fundamentals/06_local_vs_cloud_databases.md`](01_rdbms_fundamentals/06_local_vs_cloud_databases.md) — Section 6 Study Notes
 * 💾 [`01_rdbms_fundamentals/01_students_courses_enrollments.sql`](01_rdbms_fundamentals/01_students_courses_enrollments.sql) — Canonical SQL Schema
 * 🗄️ [`academic_system.db`](academic_system.db) — Live SQLite practice database
