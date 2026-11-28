@@ -1,0 +1,27 @@
+// ============================================================================
+// Lesson 2 · Section 7: Academic System ER Diagram Schema
+// Language: DBML (Database Markup Language)
+// Tool: https://dbdiagram.io
+// ============================================================================
+
+Table students {
+  student_id int [pk, note: 'Unique Student ID']
+  name varchar(50)
+  city varchar(50)
+}
+
+Table courses {
+  course_id varchar(10) [pk, note: 'Unique Course Code']
+  course_name varchar(50)
+}
+
+Table enrollments {
+  enrollment_id int [pk, increment]
+  student_id int
+  course_id varchar(10)
+}
+
+// Table Relationships (Foreign Keys)
+// 'enrollments' connects 'students' and 'courses' (Many-to-Many resolved)
+Ref: enrollments.student_id > students.student_id
+Ref: enrollments.course_id > courses.course_id

@@ -1,7 +1,7 @@
 # 🗄️ Database Management Systems
 ## Chapter 1: Database Foundations
 
-> **Overall Progress:** 🟡 Lesson 2 in Progress (Sections 1 to 6 Complete)  
+> **Overall Progress:** 🟡 Lesson 2 Content Complete (Sections 1 to 7 Complete!)  
 > **Student:** P R Vijay ([@pr-vijay](https://github.com/pr-vijay))  
 > **Repository:** [github.com/pr-vijay/Database-Foundations-and-SQL](https://github.com/pr-vijay/Database-Foundations-and-SQL)  
 > **Tools Installed:** ✅ PostgreSQL (Host: `localhost:5432`) | ✅ DBeaver Community Edition (v26.2.5) | ☁️ Supabase Cloud SQL
@@ -31,7 +31,7 @@
 ---
 
 ## 📚 Lesson 2: Fundamentals of SQL Commands
-*(7 Sections · 5 Activities · In Progress)*
+*(7 Sections · 5 Activities · All 7 Sections Completed)*
 
 - [x] **Section 1: Tools — DBeaver & PostgreSQL**  
   📁 Notes: [`02_ddl_and_dml/01_dbeaver_and_postgresql_setup.md`](02_ddl_and_dml/01_dbeaver_and_postgresql_setup.md)
@@ -52,12 +52,15 @@
   💾 SQL: [`02_ddl_and_dml/05_dml_and_dql_practice.sql`](02_ddl_and_dml/05_dml_and_dql_practice.sql)
 
 - [x] **Section 6: Keys & Relationships**  
-  *Covered: Primary Key (unique, not null), Foreign Key (connects tables, can repeat), Unique Key (no duplicates, allows null), Composite Key (multi-column PK), and bridge tables.*  
   📁 Notes: [`02_ddl_and_dml/06_keys_and_relationships.md`](02_ddl_and_dml/06_keys_and_relationships.md)  
   💾 SQL: [`02_ddl_and_dml/06_keys_practice.sql`](02_ddl_and_dml/06_keys_practice.sql)
 
-- [ ] **Section 7: ER Diagrams (dbdiagram.io & DBML)** *(Up Next)*
-- [ ] **Activities & Challenge Questions**
+- [x] **Section 7: ER Diagrams (dbdiagram.io & DBML)**  
+  *Covered: ER concepts (Entities = Tables, Attributes = Columns, Relationships = Connections), DBML syntax, and visual modeling with dbdiagram.io.*  
+  📁 Notes: [`02_ddl_and_dml/07_er_modeling_and_dbdiagram.md`](02_ddl_and_dml/07_er_modeling_and_dbdiagram.md)  
+  📜 DBML: [`02_ddl_and_dml/07_academic_model.dbml`](02_ddl_and_dml/07_academic_model.dbml)
+
+- [ ] **Activities & Challenge Questions** *(Up Next)*
 
 ---
 
@@ -67,6 +70,8 @@
 ---
 
 ## 📁 Workspace Files
+* 📄 [`02_ddl_and_dml/07_er_modeling_and_dbdiagram.md`](02_ddl_and_dml/07_er_modeling_and_dbdiagram.md)
+* 📜 [`02_ddl_and_dml/07_academic_model.dbml`](02_ddl_and_dml/07_academic_model.dbml)
 * 📄 [`02_ddl_and_dml/06_keys_and_relationships.md`](02_ddl_and_dml/06_keys_and_relationships.md)
 * 💾 [`02_ddl_and_dml/06_keys_practice.sql`](02_ddl_and_dml/06_keys_practice.sql)
 * 📄 [`02_ddl_and_dml/05_dml_and_dql_operations.md`](02_ddl_and_dml/05_dml_and_dql_operations.md)
