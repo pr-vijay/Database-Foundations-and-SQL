@@ -1,7 +1,7 @@
 # 🗄️ Database Management Systems
 ## Chapter 1: Database Foundations
 
-> **Overall Progress:** 🟡 Lesson 2 in Progress (Sections 1 to 4 Complete)  
+> **Overall Progress:** 🟡 Lesson 2 in Progress (Sections 1 to 5 Complete)  
 > **Student:** P R Vijay ([@pr-vijay](https://github.com/pr-vijay))  
 > **Repository:** [github.com/pr-vijay/Database-Foundations-and-SQL](https://github.com/pr-vijay/Database-Foundations-and-SQL)  
 > **Tools Installed:** ✅ PostgreSQL (Host: `localhost:5432`) | ✅ DBeaver Community Edition (v26.2.5) | ☁️ Supabase Cloud SQL
@@ -44,12 +44,15 @@
   📁 Notes: [`02_ddl_and_dml/03_dbms_data_types.md`](02_ddl_and_dml/03_dbms_data_types.md)
 
 - [x] **Section 4: DDL Commands (Structure)**  
-  *Covered: DBeaver SQL Editor workflow, CREATE, ALTER (ADD, TYPE, DROP), RENAME (table & column), TRUNCATE vs DROP vs DELETE.*  
   📁 Notes: [`02_ddl_and_dml/04_ddl_operations_guide.md`](02_ddl_and_dml/04_ddl_operations_guide.md)  
   💾 SQL: [`02_ddl_and_dml/04_ddl_commands_practice.sql`](02_ddl_and_dml/04_ddl_commands_practice.sql)
 
-- [ ] **Section 5: DML & DQL (Data Operations)** *(Up Next)*
-- [ ] **Section 6: Keys & Relationships**
+- [x] **Section 5: DML & DQL (Data Operations)**  
+  *Covered: INSERT (add rows), SELECT (read all, specific columns, WHERE filtering), UPDATE (modify with WHERE), DELETE (remove with WHERE), and the CRUD mapping rule.*  
+  📁 Notes: [`02_ddl_and_dml/05_dml_and_dql_operations.md`](02_ddl_and_dml/05_dml_and_dql_operations.md)  
+  💾 SQL: [`02_ddl_and_dml/05_dml_and_dql_practice.sql`](02_ddl_and_dml/05_dml_and_dql_practice.sql)
+
+- [ ] **Section 6: Keys & Relationships** *(Up Next)*
 - [ ] **Section 7: ER Diagrams (dbdiagram.io & DBML)**
 - [ ] **Activities & Challenge Questions**
 
@@ -61,11 +64,12 @@
 ---
 
 ## 📁 Workspace Files
-* 📄 [`02_ddl_and_dml/01_dbeaver_and_postgresql_setup.md`](02_ddl_and_dml/01_dbeaver_and_postgresql_setup.md)
-* 📄 [`02_ddl_and_dml/02_supabase_cloud_sql.md`](02_ddl_and_dml/02_supabase_cloud_sql.md)
-* 📄 [`02_ddl_and_dml/03_dbms_data_types.md`](02_ddl_and_dml/03_dbms_data_types.md)
+* 📄 [`02_ddl_and_dml/05_dml_and_dql_operations.md`](02_ddl_and_dml/05_dml_and_dql_operations.md)
+* 💾 [`02_ddl_and_dml/05_dml_and_dql_practice.sql`](02_ddl_and_dml/05_dml_and_dql_practice.sql)
 * 📄 [`02_ddl_and_dml/04_ddl_operations_guide.md`](02_ddl_and_dml/04_ddl_operations_guide.md)
 * 💾 [`02_ddl_and_dml/04_ddl_commands_practice.sql`](02_ddl_and_dml/04_ddl_commands_practice.sql)
+* 📄 [`02_ddl_and_dml/03_dbms_data_types.md`](02_ddl_and_dml/03_dbms_data_types.md)
+* 📄 [`02_ddl_and_dml/02_supabase_cloud_sql.md`](02_ddl_and_dml/02_supabase_cloud_sql.md)
 * 💾 [`02_ddl_and_dml/02_supabase_students_practice.sql`](02_ddl_and_dml/02_supabase_students_practice.sql)
-* 💾 [`01_rdbms_fundamentals/01_students_courses_enrollments.sql`](01_rdbms_fundamentals/01_students_courses_enrollments.sql)
+* 📄 [`02_ddl_and_dml/01_dbeaver_and_postgresql_setup.md`](02_ddl_and_dml/01_dbeaver_and_postgresql_setup.md)
 * 🗄️ [`academic_system.db`](academic_system.db)
