@@ -1,7 +1,7 @@
 # 🗄️ Database Management Systems
 ## Chapter 1: Database Foundations
 
-> **Overall Progress:** 🟡 Lesson 2 in Progress (Sections 1 to 5 Complete)  
+> **Overall Progress:** 🟡 Lesson 2 in Progress (Sections 1 to 6 Complete)  
 > **Student:** P R Vijay ([@pr-vijay](https://github.com/pr-vijay))  
 > **Repository:** [github.com/pr-vijay/Database-Foundations-and-SQL](https://github.com/pr-vijay/Database-Foundations-and-SQL)  
 > **Tools Installed:** ✅ PostgreSQL (Host: `localhost:5432`) | ✅ DBeaver Community Edition (v26.2.5) | ☁️ Supabase Cloud SQL
@@ -48,12 +48,15 @@
   💾 SQL: [`02_ddl_and_dml/04_ddl_commands_practice.sql`](02_ddl_and_dml/04_ddl_commands_practice.sql)
 
 - [x] **Section 5: DML & DQL (Data Operations)**  
-  *Covered: INSERT (add rows), SELECT (read all, specific columns, WHERE filtering), UPDATE (modify with WHERE), DELETE (remove with WHERE), and the CRUD mapping rule.*  
   📁 Notes: [`02_ddl_and_dml/05_dml_and_dql_operations.md`](02_ddl_and_dml/05_dml_and_dql_operations.md)  
   💾 SQL: [`02_ddl_and_dml/05_dml_and_dql_practice.sql`](02_ddl_and_dml/05_dml_and_dql_practice.sql)
 
-- [ ] **Section 6: Keys & Relationships** *(Up Next)*
-- [ ] **Section 7: ER Diagrams (dbdiagram.io & DBML)**
+- [x] **Section 6: Keys & Relationships**  
+  *Covered: Primary Key (unique, not null), Foreign Key (connects tables, can repeat), Unique Key (no duplicates, allows null), Composite Key (multi-column PK), and bridge tables.*  
+  📁 Notes: [`02_ddl_and_dml/06_keys_and_relationships.md`](02_ddl_and_dml/06_keys_and_relationships.md)  
+  💾 SQL: [`02_ddl_and_dml/06_keys_practice.sql`](02_ddl_and_dml/06_keys_practice.sql)
+
+- [ ] **Section 7: ER Diagrams (dbdiagram.io & DBML)** *(Up Next)*
 - [ ] **Activities & Challenge Questions**
 
 ---
@@ -64,6 +67,8 @@
 ---
 
 ## 📁 Workspace Files
+* 📄 [`02_ddl_and_dml/06_keys_and_relationships.md`](02_ddl_and_dml/06_keys_and_relationships.md)
+* 💾 [`02_ddl_and_dml/06_keys_practice.sql`](02_ddl_and_dml/06_keys_practice.sql)
 * 📄 [`02_ddl_and_dml/05_dml_and_dql_operations.md`](02_ddl_and_dml/05_dml_and_dql_operations.md)
 * 💾 [`02_ddl_and_dml/05_dml_and_dql_practice.sql`](02_ddl_and_dml/05_dml_and_dql_practice.sql)
 * 📄 [`02_ddl_and_dml/04_ddl_operations_guide.md`](02_ddl_and_dml/04_ddl_operations_guide.md)
