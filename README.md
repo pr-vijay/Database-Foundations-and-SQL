@@ -1,14 +1,14 @@
 # 🗄️ Database Management Systems
 ## Chapter 1: Database Foundations
 
-> **Overall Progress:** 🟡 In Progress (Step-by-Step Learning)  
+> **Overall Progress:** 🟡 Lesson 1 Complete ➔ Moving to Lesson 2!  
 > **Student:** P R Vijay ([@pr-vijay](https://github.com/pr-vijay))  
 > **Repository:** [github.com/pr-vijay/Database-Foundations-and-SQL](https://github.com/pr-vijay/Database-Foundations-and-SQL)
 
 ---
 
 ## 📚 Lesson 1: Introduction to Databases, DBMS, and Database Design
-*(6 Sections · 5 Activities · ✅ COMPLETE)*
+*(6 Sections · 5 Activities · 5 Challenge Questions · ✅ 100% COMPLETE)*
 
 - [x] **Section 1: Evolution of Data Storage — File Systems vs. Databases**  
   *Covered: The school CSV scenario, the 7 file-system problems, and how databases solve them.*  
@@ -35,24 +35,34 @@
   📁 Notes: [`01_rdbms_fundamentals/06_local_vs_cloud_databases.md`](01_rdbms_fundamentals/06_local_vs_cloud_databases.md)
 
 - [x] **Activities 1 to 5 (Concept Verification & Scenarios)**  
-  *Covered: 5 interactive activities: File-system problems, Data vs DB vs DBMS classification, Database type selection, Command classification, Local vs Cloud decision-making.*  
+  *Covered: 5 interactive activities across all topics.*  
   📁 Solutions: [`01_rdbms_fundamentals/07_activities_and_solutions.md`](01_rdbms_fundamentals/07_activities_and_solutions.md)
+
+- [x] **Lesson 1 Recap & Final Challenge Questions**  
+  *Covered: Summary of key principles and 5 challenge questions (Redundancy, Database vs DBMS, Graph DB, TRUNCATE vs DROP, Local DB).*  
+  📁 Solutions: [`01_rdbms_fundamentals/08_lesson_1_recap_and_challenge.md`](01_rdbms_fundamentals/08_lesson_1_recap_and_challenge.md)
 
 ---
 
-## 📚 Upcoming Lessons in Chapter 1
-- **Lesson 2:** Fundamentals of SQL Query with PostgreSQL and DBeaver *(Up Next)*
-- **Lesson 3:** Database Transactions & ER Diagrams
+## 📚 Lesson 2: Fundamentals of SQL Query with PostgreSQL and DBeaver *(Up Next)*
+- [ ] Role of PostgreSQL (DBMS engine) & DBeaver (client GUI)
+- [ ] Connecting to PostgreSQL (Host, Port, User, Password)
+- [ ] Navigating Databases, Schemas, and Tables
+- [ ] PostgreSQL Data Types
+- [ ] DDL Commands: `CREATE`, `ALTER`, `RENAME`, `TRUNCATE`, `DROP`
+- [ ] DML & DQL Commands: `INSERT`, `SELECT`, `UPDATE`, `DELETE`
+- [ ] Primary Keys, Foreign Keys, Unique & Composite Constraints
 
 ---
 
 ## 📁 Workspace Files
-* 📄 [`01_rdbms_fundamentals/01_file_systems_vs_databases.md`](01_rdbms_fundamentals/01_file_systems_vs_databases.md) — Section 1 Study Notes
-* 📄 [`01_rdbms_fundamentals/02_data_database_dbms.md`](01_rdbms_fundamentals/02_data_database_dbms.md) — Section 2 Study Notes
-* 📄 [`01_rdbms_fundamentals/03_database_types.md`](01_rdbms_fundamentals/03_database_types.md) — Section 3 Study Notes
-* 📄 [`01_rdbms_fundamentals/04_relational_model_structure.md`](01_rdbms_fundamentals/04_relational_model_structure.md) — Section 4 Study Notes
-* 📄 [`01_rdbms_fundamentals/05_the_five_database_languages.md`](01_rdbms_fundamentals/05_the_five_database_languages.md) — Section 5 Study Notes
-* 📄 [`01_rdbms_fundamentals/06_local_vs_cloud_databases.md`](01_rdbms_fundamentals/06_local_vs_cloud_databases.md) — Section 6 Study Notes
-* 📄 [`01_rdbms_fundamentals/07_activities_and_solutions.md`](01_rdbms_fundamentals/07_activities_and_solutions.md) — All 5 Activities & Verified Solutions
-* 💾 [`01_rdbms_fundamentals/01_students_courses_enrollments.sql`](01_rdbms_fundamentals/01_students_courses_enrollments.sql) — Canonical SQL Schema
-* 🗄️ [`academic_system.db`](academic_system.db) — Live SQLite practice database
+* 📄 [`01_rdbms_fundamentals/01_file_systems_vs_databases.md`](01_rdbms_fundamentals/01_file_systems_vs_databases.md)
+* 📄 [`01_rdbms_fundamentals/02_data_database_dbms.md`](01_rdbms_fundamentals/02_data_database_dbms.md)
+* 📄 [`01_rdbms_fundamentals/03_database_types.md`](01_rdbms_fundamentals/03_database_types.md)
+* 📄 [`01_rdbms_fundamentals/04_relational_model_structure.md`](01_rdbms_fundamentals/04_relational_model_structure.md)
+* 📄 [`01_rdbms_fundamentals/05_the_five_database_languages.md`](01_rdbms_fundamentals/05_the_five_database_languages.md)
+* 📄 [`01_rdbms_fundamentals/06_local_vs_cloud_databases.md`](01_rdbms_fundamentals/06_local_vs_cloud_databases.md)
+* 📄 [`01_rdbms_fundamentals/07_activities_and_solutions.md`](01_rdbms_fundamentals/07_activities_and_solutions.md)
+* 📄 [`01_rdbms_fundamentals/08_lesson_1_recap_and_challenge.md`](01_rdbms_fundamentals/08_lesson_1_recap_and_challenge.md)
+* 💾 [`01_rdbms_fundamentals/01_students_courses_enrollments.sql`](01_rdbms_fundamentals/01_students_courses_enrollments.sql)
+* 🗄️ [`academic_system.db`](academic_system.db)
