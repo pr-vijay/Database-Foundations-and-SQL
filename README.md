@@ -1,7 +1,7 @@
 # 🗄️ Database Management Systems
 ## Chapter 1: Database Foundations
 
-> **Overall Progress:** 🟡 Lesson 2 Content Complete (Sections 1 to 7 Complete!)  
+> **Overall Progress:** 🟡 Lesson 2 (Content & Activities Complete)  
 > **Student:** P R Vijay ([@pr-vijay](https://github.com/pr-vijay))  
 > **Repository:** [github.com/pr-vijay/Database-Foundations-and-SQL](https://github.com/pr-vijay/Database-Foundations-and-SQL)  
 > **Tools Installed:** ✅ PostgreSQL (Host: `localhost:5432`) | ✅ DBeaver Community Edition (v26.2.5) | ☁️ Supabase Cloud SQL
@@ -31,7 +31,7 @@
 ---
 
 ## 📚 Lesson 2: Fundamentals of SQL Commands
-*(7 Sections · 5 Activities · All 7 Sections Completed)*
+*(7 Sections · 5 Activities · In Progress)*
 
 - [x] **Section 1: Tools — DBeaver & PostgreSQL**  
   📁 Notes: [`02_ddl_and_dml/01_dbeaver_and_postgresql_setup.md`](02_ddl_and_dml/01_dbeaver_and_postgresql_setup.md)
@@ -56,11 +56,14 @@
   💾 SQL: [`02_ddl_and_dml/06_keys_practice.sql`](02_ddl_and_dml/06_keys_practice.sql)
 
 - [x] **Section 7: ER Diagrams (dbdiagram.io & DBML)**  
-  *Covered: ER concepts (Entities = Tables, Attributes = Columns, Relationships = Connections), DBML syntax, and visual modeling with dbdiagram.io.*  
   📁 Notes: [`02_ddl_and_dml/07_er_modeling_and_dbdiagram.md`](02_ddl_and_dml/07_er_modeling_and_dbdiagram.md)  
   📜 DBML: [`02_ddl_and_dml/07_academic_model.dbml`](02_ddl_and_dml/07_academic_model.dbml)
 
-- [ ] **Activities & Challenge Questions** *(Up Next)*
+- [x] **Activities 1 to 5 (Hands-on SQL & Modeling Verification)**  
+  *Covered: DDL table modification, DML/DQL CRUD queries, Keys identification, Related tables schema, and dbdiagram.io ER model.*  
+  📁 Solutions: [`02_ddl_and_dml/08_lesson_2_activities_and_solutions.md`](02_ddl_and_dml/08_lesson_2_activities_and_solutions.md)
+
+- [ ] **Lesson 2 Recap & Challenge Questions** *(Up Next)*
 
 ---
 
@@ -70,6 +73,7 @@
 ---
 
 ## 📁 Workspace Files
+* 📄 [`02_ddl_and_dml/08_lesson_2_activities_and_solutions.md`](02_ddl_and_dml/08_lesson_2_activities_and_solutions.md)
 * 📄 [`02_ddl_and_dml/07_er_modeling_and_dbdiagram.md`](02_ddl_and_dml/07_er_modeling_and_dbdiagram.md)
 * 📜 [`02_ddl_and_dml/07_academic_model.dbml`](02_ddl_and_dml/07_academic_model.dbml)
 * 📄 [`02_ddl_and_dml/06_keys_and_relationships.md`](02_ddl_and_dml/06_keys_and_relationships.md)
