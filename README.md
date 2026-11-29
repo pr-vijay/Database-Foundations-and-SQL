@@ -1,10 +1,10 @@
 # 🗄️ Database Management Systems & SQL Engineering
 ## Interactive Learning Roadmap & Practical Exercises
 
-> **Overall Progress:** 🟢 Chapters 1 & 2 Complete!  
+> **Overall Progress:** 🟢 Chapters 1, 2 & Skill Builder Lab Complete!  
 > **Student:** P R Vijay ([@pr-vijay](https://github.com/pr-vijay))  
 > **Repository:** [github.com/pr-vijay/Database-Foundations-and-SQL](https://github.com/pr-vijay/Database-Foundations-and-SQL)  
-> **Local Engines:** ✅ PostgreSQL (`localhost:5432`) | ✅ DBeaver Community (v26.2.5) | ☁️ Supabase Cloud SQL
+> **Local Engines:** ✅ PostgreSQL (`localhost:5432`) | ✅ DBeaver Community (v26.2.5) | ☁️ Supabase Cloud SQL | 🐍 SQLite3 + Pandas
 
 ---
 
@@ -50,6 +50,32 @@
 
 ---
 
+## 🧪 Skill Builder Lab: Database Foundations
+### **10 Progressive Lab Questions & Coding Assessment (100% Solved & Verified)**
+📁 Lab Guide & Colab Cheatsheet: [`skill_builder_lab/01_database_foundations_lab_guide.md`](skill_builder_lab/01_database_foundations_lab_guide.md)  
+💾 Executable SQL Master Script: [`skill_builder_lab/database_foundations_lab.sql`](skill_builder_lab/database_foundations_lab.sql)  
+🐍 Python Local Test Suite: [`skill_builder_lab/run_lab_assessment.py`](skill_builder_lab/run_lab_assessment.py)
+
+| Q# | Topic / Clause | Question Focus | SQL Variable | Status |
+| :---: | :--- | :--- | :---: | :---: |
+| **Q1** | `CREATE TABLE` | Create `students_test` with constraints & data types | `q1_sql` | ✅ Verified |
+| **Q2** | `INSERT INTO` | Insert 3 rows into `students_test` | `q2_sql` | ✅ Verified |
+| **Q3** | `SELECT columns` | Display specific columns (`name`, `city`) | `q3_sql` | ✅ Verified |
+| **Q4** | `WHERE clause` | Filter students by city (`city = 'Delhi'`) | `q4_sql` | ✅ Verified |
+| **Q5** | `AND operator` | Multiple conditions (`marks > 80 AND age >= 21`) | `q5_sql` | ✅ Verified |
+| **Q6** | `IN operator` | Value list matching (`city IN ('Delhi', 'Mumbai')`) | `q6_sql` | ✅ Verified |
+| **Q7** | `LIKE operator` | Pattern matching trailing character (`name LIKE '%a'`) | `q7_sql` | ✅ Verified |
+| **Q8** | `BETWEEN operator` | Inclusive range filtering (`marks BETWEEN 70 AND 90`) | `q8_sql` | ✅ Verified |
+| **Q9** | `MAX() aggregate` | Aggregate maximum score with alias (`MAX(marks) AS highest_marks`) | `q9_sql` | ✅ Verified |
+| **Q10** | `GROUP BY & HAVING`| Group count and post-aggregate filter (`COUNT(*) > 1`) | `q10_sql` | ✅ Verified |
+
+To run the local test suite and verify all 10 questions:
+```bash
+python skill_builder_lab/run_lab_assessment.py
+```
+
+---
+
 ## 📚 Next Up: Joins Mastery & Operational Queries
 - Multi-table relationships
 - `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, `FULL OUTER JOIN`
@@ -57,9 +83,10 @@
 
 ---
 
-## 📁 Workspace Files
+## 📁 Repository Structure
 * 📁 `01_rdbms_fundamentals/` — Chapter 1 Lesson 1 notes, schemas, activities
 * 📁 `02_ddl_and_dml/` — Chapter 1 Lesson 2 notes, DDL/DML scripts, DBML model
 * 📁 `03_basic_to_advanced_queries/` — Chapter 2 Advanced SQL notes, queries, solutions
+* 📁 `skill_builder_lab/` — Skill Builder Lab: Database Foundations (10 Questions + Guide + Python Runner)
 * 📁 `practice_exercises/` — All assessment query solutions (Sets 1 & 2)
 * 🗄️ `academic_system.db` — Live SQLite database pre-seeded with all practice tables
