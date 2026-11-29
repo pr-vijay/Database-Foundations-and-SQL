@@ -76,10 +76,42 @@ python skill_builder_lab/run_lab_assessment.py
 
 ---
 
-## 📚 Next Up: Joins Mastery & Operational Queries
-- Multi-table relationships
-- `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, `FULL OUTER JOIN`
-- Common Table Expressions (CTEs) & Subqueries
+## 🔗 Chapter 3: SQL & Operational Data Systems
+### **Lesson 1: Dealing With Multiple Tables** *(✅ 100% Complete)*
+> *9 Sections · ~55 min · 5 Activities*
+
+Covers: normalization, subqueries (scalar, multi-row, derived table, SELECT-inline), and all JOIN types.
+
+| File | Purpose |
+| :--- | :--- |
+| 📁 [`04_joins_mastery/01_dealing_with_multiple_tables.md`](04_joins_mastery/01_dealing_with_multiple_tables.md) | Full lesson notes: 9 sections, all concepts, cheatsheet |
+| 💾 [`04_joins_mastery/02_multiple_tables_practice.sql`](04_joins_mastery/02_multiple_tables_practice.sql) | All SQL from the lesson: schema, subqueries, every JOIN type |
+| 🐍 [`04_joins_mastery/run_lesson1_tests.py`](04_joins_mastery/run_lesson1_tests.py) | Python test runner — 16/16 tests verified |
+
+**Topics covered:**
+
+| # | Section | Key Concept |
+| :---: | :--- | :--- |
+| 1 | Why many tables | Redundancy, inconsistency, update/deletion problems |
+| 2 | Normalization | One entity per table, linked by Foreign Keys |
+| 3 | Subqueries | Inner query feeds result to outer query |
+| 4 | Subquery placement | In `WHERE`, `FROM` (derived table), `SELECT` (scalar) |
+| 5 | `INNER JOIN` | Only matching rows; Neha excluded |
+| 6 | `LEFT`, `RIGHT`, `FULL OUTER`, `CROSS JOIN` | Outer JOINs + Cartesian product |
+| 7 | `SELF JOIN` + 3-table JOIN | Hierarchical relationships + chained joins |
+| 8 | Execution order | `FROM → JOIN → ON → WHERE → SELECT → ORDER BY` |
+| 9 | Anti-Join + choosing JOINs | `LEFT JOIN + IS NULL` to find unmatched rows |
+
+```bash
+python 04_joins_mastery/run_lesson1_tests.py
+# 📊 RESULTS: 16 / 16 PASSED (100%)
+```
+
+---
+
+## 📚 Next Up: Lesson 2 — Advanced Joins
+- `CROSS JOIN`, `INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, `FULL OUTER JOIN`, Self Joins
+- Deeper join strategies, complex multi-table patterns
 
 ---
 
