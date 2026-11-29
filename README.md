@@ -11,13 +11,13 @@
 ## 🏆 Chapter 1: Database Foundations *(✅ 100% Complete)*
 * **Lesson 1: Introduction to Databases, DBMS & Database Design** (6 Sections · 5 Activities · 5 Challenge Questions)
 * **Lesson 2: Fundamentals of SQL Commands with PostgreSQL & DBeaver** (7 Sections · 5 Activities · 5 Challenge Questions)
-* **Foundational Assessments:** 5 SQL Assessment Queries in `practice_exercises/`
+* **Foundational Assessments:** [`practice_exercises/01_foundational_sql_queries_test.sql`](practice_exercises/01_foundational_sql_queries_test.sql)
 
 ---
 
 ## 🚀 Chapter 2: SQL & Operational Data Systems
 ### **Advanced SELECT Queries and Data Filtering**
-*(10 Sections · 5 Activities · 5 Challenge Questions · ✅ 100% COMPLETE)*
+*(10 Sections · 5 Activities · 5 Challenge Questions · 5 Assessment Queries · ✅ 100% COMPLETE)*
 
 - [x] **Section 1: The Sample Table Setup (`students`)**  
   📁 Notes: [`03_basic_to_advanced_queries/01_setup_students_table.md`](03_basic_to_advanced_queries/01_setup_students_table.md)  
@@ -40,11 +40,13 @@
   📁 Notes: [`03_basic_to_advanced_queries/05_aggregations_and_grouping.md`](03_basic_to_advanced_queries/05_aggregations_and_grouping.md)
 
 - [x] **Activities 1 to 5 (Full Query Mastery)**  
-  *Covered: Filtering student records, IN/BETWEEN/LIKE/DISTINCT practice, Sorting & Aggregates, GROUP BY & HAVING, and the Master Combined Query.*  
   📁 Solutions: [`03_basic_to_advanced_queries/06_chapter_2_activities_and_challenge.md`](03_basic_to_advanced_queries/06_chapter_2_activities_and_challenge.md)
 
 - [x] **Chapter 2 Master Script:**  
   💾 SQL: [`03_basic_to_advanced_queries/07_all_advanced_queries_master.sql`](03_basic_to_advanced_queries/07_all_advanced_queries_master.sql)
+
+- [x] **Chapter 2 Assessment Test (5 Platform Questions):**  
+  💾 SQL: [`practice_exercises/02_advanced_select_assessment_test.sql`](practice_exercises/02_advanced_select_assessment_test.sql)
 
 ---
 
@@ -59,5 +61,5 @@
 * 📁 `01_rdbms_fundamentals/` — Chapter 1 Lesson 1 notes, schemas, activities
 * 📁 `02_ddl_and_dml/` — Chapter 1 Lesson 2 notes, DDL/DML scripts, DBML model
 * 📁 `03_basic_to_advanced_queries/` — Chapter 2 Advanced SQL notes, queries, solutions
-* 📁 `practice_exercises/` — Assessment queries & platform tests
-* 🗄️ `academic_system.db` — Live SQLite database pre-seeded with all tables
+* 📁 `practice_exercises/` — All assessment query solutions (Sets 1 & 2)
+* 🗄️ `academic_system.db` — Live SQLite database pre-seeded with all practice tables
