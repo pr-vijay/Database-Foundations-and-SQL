@@ -1,7 +1,7 @@
 # 🗄️ Database Management Systems & SQL Engineering
 ## Interactive Learning Roadmap & Practical Exercises
 
-> **Overall Progress:** 🟡 Chapter 2 in Progress (Sections 1 & 2 Complete)  
+> **Overall Progress:** 🟡 Chapter 2 in Progress (Sections 1 to 3 Complete)  
 > **Student:** P R Vijay ([@pr-vijay](https://github.com/pr-vijay))  
 > **Repository:** [github.com/pr-vijay/Database-Foundations-and-SQL](https://github.com/pr-vijay/Database-Foundations-and-SQL)  
 > **Local Engines:** ✅ PostgreSQL (`localhost:5432`) | ✅ DBeaver Community (v26.2.5) | ☁️ Supabase Cloud SQL
@@ -24,12 +24,15 @@
   💾 SQL: [`03_basic_to_advanced_queries/01_setup_advanced_students_table.sql`](03_basic_to_advanced_queries/01_setup_advanced_students_table.sql)
 
 - [x] **Section 2: SELECT & Aliases (Fetching data, AS, LIMIT)**  
-  *Covered: Full scan (`SELECT *`), column projection, temporary aliases (`AS`), and row-capping (`LIMIT`).*  
   📁 Notes: [`03_basic_to_advanced_queries/02_select_aliases_and_limit.md`](03_basic_to_advanced_queries/02_select_aliases_and_limit.md)  
   💾 SQL: [`03_basic_to_advanced_queries/02_select_aliases_limit_practice.sql`](03_basic_to_advanced_queries/02_select_aliases_limit_practice.sql)
 
-- [ ] **Section 3: WHERE & Operators (Filtering rows: =, >, <, >=, <=, !=)** *(Up Next)*
-- [ ] **Section 4: Combining Conditions (AND, OR, NOT, BETWEEN, IN)**
+- [x] **Section 3: WHERE & Operators (Filtering rows: =, >, <, >=, <=, !=)**  
+  *Covered: Row-level filtering with comparison operators (`=`, `!=`, `<`, `>`, `<=`, `>=`), and logic verification.*  
+  📁 Notes: [`03_basic_to_advanced_queries/03_where_and_comparison_operators.md`](03_basic_to_advanced_queries/03_where_and_comparison_operators.md)  
+  💾 SQL: [`03_basic_to_advanced_queries/03_where_operators_practice.sql`](03_basic_to_advanced_queries/03_where_operators_practice.sql)
+
+- [ ] **Section 4: Combining Conditions (AND, OR, NOT, BETWEEN, IN)** *(Up Next)*
 - [ ] **Section 5: LIKE & DISTINCT (Patterns & unique values)**
 - [ ] **Section 6: ORDER BY (Sorting ASC/DESC)**
 - [ ] **Section 7: Aggregates (COUNT, SUM, AVG, MIN, MAX, STRING_AGG)**
